@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.traceget</groupId>
+        <artifactId>traceget-parent</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+        <relativePath>../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>traceget-cli</artifactId>
+    <name>TraceGet legacy CLI</name>
+    <build>
+        <finalName>termget</finalName>
+        <sourceDirectory>${project.basedir}/..</sourceDirectory>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <configuration>
+                    <includes>
+                        <include>ConsistencyChecker.java</include>
+                        <include>DownloadState.java</include>
+                        <include>Downloader.java</include>
+                        <include>FileInspector.java</include>
+                        <include>MagicCheck.java</include>
+                        <include>Main.java</include>
+                        <include>NetworkInfo.java</include>
+                        <include>ParallelDownloader.java</include>
+                        <include>ProgressTracker.java</include>
+                        <include>RedirectHop.java</include>
+                        <include>Report.java</include>
+                        <include>RequestOptions.java</include>
+                        <include>SequentialDownloader.java</include>
+                        <include>Signer.java</include>
+                        <include>Terminal.java</include>
+                    </includes>
+                </configuration>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-jar-plugin</artifactId>
+                <version>3.4.2</version>
+                <configuration>
+                    <archive>
+                        <manifest>
+                            <mainClass>Main</mainClass>
+                        </manifest>
+                    </archive>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+</project>

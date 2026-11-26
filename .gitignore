@@ -2,3 +2,11 @@ out/
 .idea/
 downloaded.file
 build/
+/target/
+/backend/target/
+/legacy-cli/target/
+/frontend/node_modules/
+/frontend/dist/
+.env
+.env.*
+!.env.example
